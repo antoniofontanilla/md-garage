@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #08090D;
+    color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #08090D;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Barra de precios inspirada directamente en el flyer oficial */
+  .clip-racing-bar {
+    clip-path: polygon(
+      14px 0%,
+      calc(100% - 14px) 0%,
+      100% 50%,
+      calc(100% - 14px) 100%,
+      14px 100%,
+      0% 50%
+    );
+  }
+
+  /* Cuña diagonal roja del precio */
+  .clip-price-wedge {
+    clip-path: polygon(22px 0%, 100% 0%, calc(100% - 16px) 100%, 0% 100%);
+  }
+
+  /* Corte diagonal para cintas / encabezados tipo motorsport */
+  .clip-ribbon {
+    clip-path: polygon(16px 0%, 100% 0%, calc(100% - 16px) 100%, 0% 100%);
+  }
+
+  /* Botón con bisel deportivo sutil */
+  .clip-cta {
+    clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+  }
+
+  /* Corte de esquina técnica para tarjetas de servicio */
+  .clip-tech-card {
+    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+  }
+
+  /* Textura sutil tipo fibra de carbono / rejilla técnica */
+  .bg-carbon-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+
+  .text-glow-red {
+    text-shadow: 0 0 22px rgba(217, 4, 22, 0.45);
+  }
+}
+
+/* Scrollbar oscura discreta */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08090D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1B2A42;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D90416;
+}
